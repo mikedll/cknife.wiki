@@ -1,6 +1,8 @@
 # Interact with Amazon Web Services (AWS)
 
-This tool requires the following `cknife.yml` configuration:
+Ensure you are familiar with the [AWS access key best practices](https://docs.aws.amazon.com/general/latest/gr/aws-access-keys-best-practices.html). You should not be using root-level access keys with this tool (or any tool).
+
+This tool requires the following `cknife.yml` configuration, wherein you must put your AWS access key-secret pair:
 
     ---
     key: AKIAblahblahb...
