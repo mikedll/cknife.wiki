@@ -1,1 +1,1 @@
-Copyright (c) 2018 [Michael Rivera](https://mikedll.netlify.com)
+Published under the MIT License | Copyright (c) 2018 [Michael Rivera](https://mikedll.netlify.com)
