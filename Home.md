@@ -1,13 +1,13 @@
 cknife includes the following executables.
 
-  - [[cknifeaws|Using cknifeaws]]
-  - [[cknifemail|Using cknifemail]]
-  - [[cknifemon|Using cknifemon]]
-  - [[cknifemysql|Using cknifemysql]]
-  - [[cknifepg|Using cknifepg]]
-  - [[cknifewcdir|Using cknifewcdir]]
-  - [[cknifedub|Using cknifedub]]
-  - cknifenowtimestamp
+  - [[cknifeaws|Using cknifeaws]] - AWS wrappers.
+  - [[cknifemail|Using cknifemail]] - SMTP email sender.
+  - [[cknifemon|Using cknifemon]] - Daemon that sends heartbeat signals to a place of your choosing.
+  - [[cknifemysql|Using cknifemysql]] - MySQL utilities.
+  - [[cknifepg|Using cknifepg]] - PostgreSQL utilities.
+  - [[cknifewcdir|Using cknifewcdir]] - Lines-of-code calculator.
+  - [[cknifedub|Using cknifedub]] - Spot directories that are particularly space-consuming.
+  - cknifenowtimestamp - Get a now() timestamp string.
 
 Some tools are too simple to require a separate Wiki page, so their usage is summarized here.
 
