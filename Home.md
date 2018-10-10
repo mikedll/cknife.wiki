@@ -1,10 +1,10 @@
 cknife includes the following executables.
 
   - cknifeaws
-  - [[cknifedub|cknifedub]]
+  - [[cknifedub|Using cknifedub]]
   - cknifemail  
   - cknifemon
-  - [[cknifemysql|cknifemysql]]
+  - [[cknifemysql|Using cknifemysql]]
   - cknifenowtimestamp
   - cknifepg
   - cknifewcdir
