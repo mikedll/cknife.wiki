@@ -1,0 +1,44 @@
+This finds files matching a glob pattern, then counts the lines of code in those files, then sorts them by line count in descending order, printing out the total lines of code at the end. It could be considerably improved.
+
+    > cknifewcdir "*.rb"
+    105 ./db/sample_data.rb
+    96 ./config/environments/production.rb
+    63 ./config/environments/development.rb
+    57 ./db/schema.rb
+    49 ./app/models/purchase_order.rb
+    46 ./app/controllers/line_items_controller.rb
+    46 ./config/environments/test.rb
+    42 ./db/migrate/20180926111109_initial_schema.rb
+    34 ./config/initializers/content_security_policy.rb
+    34 ./config/puma.rb
+    33 ./app/models/customer.rb
+    30 ./app/models/item.rb
+    24 ./app/models/line_item.rb
+    19 ./config/application.rb
+    17 ./app/controllers/purchase_orders_controller.rb
+    16 ./config/initializers/inflections.rb
+    16 ./config/routes.rb
+    14 ./config/initializers/assets.rb
+    14 ./config/initializers/wrap_parameters.rb
+    12 ./app/controllers/items_controller.rb
+    10 ./test/test_helper.rb
+    8 ./config/initializers/application_controller_renderer.rb
+    7 ./db/seeds.rb
+    7 ./config/initializers/backtrace_silencers.rb
+    6 ./node_modules/node-sass/src/libsass/extconf.rb
+    6 ./config/spring.rb
+    5 ./config/initializers/cookies_serializer.rb
+    5 ./config/environment.rb
+    5 ./test/application_system_test_case.rb
+    4 ./app/mailers/application_mailer.rb
+    4 ./app/channels/application_cable/connection.rb
+    4 ./app/channels/application_cable/channel.rb
+    4 ./config/boot.rb
+    4 ./config/initializers/filter_parameter_logging.rb
+    4 ./config/initializers/mime_types.rb
+    3 ./tmp/console.rb
+    3 ./app/models/application_record.rb
+    2 ./app/helpers/application_helper.rb
+    2 ./app/jobs/application_job.rb
+    2 ./app/controllers/application_controller.rb
+    Total: 862
