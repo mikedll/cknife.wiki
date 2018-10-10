@@ -1,5 +1,5 @@
 
-Here is how to use cknife to capture PostgreSQL backups and upload them to Amazon's S3 storage. Needing a backups scheme is common such as this. The approach here would be impractical if the subject database was very large, but many enterprise applications use a database that is not exceedingly large, so this would work.
+Here is how to use cknife to capture PostgreSQL backups and upload them to Amazon's S3 storage. Needing a backups scheme, such as this, is common. The approach here would be impractical if the subject database was very large, but many enterprise applications use a database that is not exceedingly large, so this would work.
 
 cknife is invoked twice, once with `cknifepg`, and again with `cknifeaws`.
 
