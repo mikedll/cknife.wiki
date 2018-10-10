@@ -10,4 +10,8 @@ cknife includes the following executables.
   - cknifewcdir
   - cknifezerigo
 
+## Recipes
+
+  - [[Nightly Database Backups|Using cknife for Database Backups]]
+
 The executables are implemented with the Ruby Thor library.
