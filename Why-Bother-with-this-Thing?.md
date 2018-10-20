@@ -12,11 +12,11 @@ move to a different project, how can you take your
 scripts with you? Why not design your scripts
 to be robust enough so that they are conventional?
 
-Why can't a [Stackoverflow](https://stackoverflow.com) question's
-answer be captured in a form that can be configured and called by you
+Why can't a [Stackoverflow question's
+answer](https://stackoverflow.com/questions/4210042/how-to-exclude-a-directory-in-find-command)  be captured in a form that can be configured and called by you
 (or someone who was in your position before), so that you don't have
 to enter the same question into
-[google.com](https://www.google.com/?q=LOL%20HALP%20ME%20CODE) again
+Google again
 later down the road?
 
 Why make a browser bookmark if you can skip the browser entirely?
@@ -34,20 +34,8 @@ developers use when at work.
 I've never used [chef](https://www.chef.io), but were I to grow
 cknife, I wouldn't be surprised to see it overlap with it.
 
-cknife currently has some wrappers around Amazon's EC2 and S3
-services. It has others around MySQL and PostgreSQL. It has a trivial
-one around [du](http://man7.org/linux/man-pages/man1/du.1.html).  The
-`cknifemon` tool, meanwhile, is a daemon that can launch PUT HTTP
-requests to an endpoint you configure, on a schedule.
-
-It can be used for system administration, but it can be also be used
-to aid developers as they acclimate themselves to a piece of
-technology with which they may not be familiar, and for which
-documentation may be a little scattered. It can be used
-to bang on a piece of technology for the sake of your own
-learning, too.
-
-To be precise, cknife consists of command line executables. These
-tools often require more information from the user, which can be put
-into a configuration file, `cknife.yml`, in YAML format, and found by
-cknife in the current working directory ($CWD) when it is invoked.
+cknife can be used for system administration, but it can also be used
+to aid developers as they move their attention through
+different toolsets during work. Opportunities
+for shortcuts and automation consistently arise
+while developing.
