@@ -20,17 +20,17 @@ cknife is invoked twice, once with `cknifepg`, and again with `cknifeaws`.
     # Delete backups on local disk older than 7 days.
     find -mtime +7 -iname "*.dump" -delete
     
-## Similar shell script for r env
+## Similar Shell Script for rbenv
 
+```
 #!/usr/bin/env bash
 
-# source "$HOME/.rvm/scripts/rvm";
-
-cd "$HOME/apps/codetours"
+cd "$HOME/apps/your_project"
 
 cknifepg capture;
 
-cknifeaws upsync codetoursbackups . --noprompt --backups-retain --glob="db*.dump";
+cknifeaws upsync backups-bucket . --noprompt --backups-retain --glob="db*.dump";
+```
 
 # Delete backups on local disk older than 7 days.
 find -mtime +7 -iname "*.dump" -delete
