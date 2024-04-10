@@ -27,13 +27,17 @@ cknife is invoked twice, once with `cknifepg`, and again with `cknifeaws`.
 
 cd "$HOME/apps/your_project"
 
+export RBENV_VERSION=3.3.0
+
 cknifepg capture;
 
 cknifeaws upsync backups-bucket . --noprompt --backups-retain --glob="db*.dump";
-```
 
 # Delete backups on local disk older than 7 days.
 find -mtime +7 -iname "*.dump" -delete
+```
+
+You should create a .ruby-version locally to enable interactive use of the script.
 
 ## Crontab Entry to Call the Shell Script Daily at 2am.
 
