@@ -20,6 +20,21 @@ cknife is invoked twice, once with `cknifepg`, and again with `cknifeaws`.
     # Delete backups on local disk older than 7 days.
     find -mtime +7 -iname "*.dump" -delete
     
+## Similar shell script for r env
+
+#!/usr/bin/env bash
+
+# source "$HOME/.rvm/scripts/rvm";
+
+cd "$HOME/apps/codetours"
+
+cknifepg capture;
+
+cknifeaws upsync codetoursbackups . --noprompt --backups-retain --glob="db*.dump";
+
+# Delete backups on local disk older than 7 days.
+find -mtime +7 -iname "*.dump" -delete
+
 ## Crontab Entry to Call the Shell Script Daily at 2am.
 
 Examine [crontab](http://en.wikipedia.org/wiki/Cron#Examples) for reference.
