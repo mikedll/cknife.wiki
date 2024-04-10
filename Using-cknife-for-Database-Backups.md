@@ -37,7 +37,7 @@ cknifeaws upsync backups-bucket . --noprompt --backups-retain --glob="db*.dump";
 find -mtime +7 -iname "*.dump" -delete
 ```
 
-You should create a .ruby-version locally to enable interactive use of the script.
+You should create a `.ruby-version` locally to enable interactive use of the script.
 
 ## Crontab Entry to Call the Shell Script Daily at 2am.
 
