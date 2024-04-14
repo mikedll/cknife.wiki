@@ -25,13 +25,15 @@ cknife is invoked twice, once with `cknifepg`, and again with `cknifeaws`.
 ```
 #!/usr/bin/env bash
 
-cd "$HOME/apps/your_project"
+eval "$(/home/mrmike/.rbenv/bin/rbenv init - bash)"
 
-export RBENV_VERSION=3.3.0
+cd "$HOME/apps/codetours/dbbackups"
+
+rbenv shell 3.3.0
 
 cknifepg capture;
 
-cknifeaws upsync backups-bucket . --noprompt --backups-retain --glob="db*.dump";
+cknifeaws upsync codetoursbackups . --noprompt --backups-retain --glob="db*.dump";
 
 # Delete backups on local disk older than 7 days.
 find -mtime +7 -iname "*.dump" -delete
