@@ -29,8 +29,6 @@ eval "$(/home/mrmike/.rbenv/bin/rbenv init - bash)"
 
 cd "$HOME/apps/codetours/dbbackups"
 
-rbenv shell 3.3.0
-
 cknifepg capture;
 
 cknifeaws upsync codetoursbackups . --noprompt --backups-retain --glob="db*.dump";
